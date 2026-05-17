@@ -1,0 +1,14 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="text-center mt-5">
+    <h1>Welcome to Expreso Finance</h1>
+    <p class="text-muted">Track your business income and expenses easily.</p>
+    {% if not session.user_id %}
+    <a href="/register" class="btn btn-success me-2">Get Started</a>
+    <a href="/login" class="btn btn-outline-secondary">Login</a>
+    {% else %}
+    <a href="/dashboard" class="btn btn-success">Go to Dashboard</a>
+    {% endif %}
+</div>
+{% endblock %}
